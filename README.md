@@ -149,10 +149,10 @@ ip.addr == 192.168.10.10
 Filters traffic involving a particular IP address.
 
 ```wireshark
-ip.src == 192.168.10.66<img 
+ip.src == 192.168.10.66 
 
 ```
-width="2736" height="1824" alt="tcp00" src="https://github.com/user-attachments/assets/1496f738-112d-4b03-984c-85ec09b6020f" />
+<img width="2736" height="1824" alt="tcp00" src="https://github.com/user-attachments/assets/1496f738-112d-4b03-984c-85ec09b6020f" />
 
 Displays packets originating from a particular IP address.
 
